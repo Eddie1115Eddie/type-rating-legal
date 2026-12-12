@@ -1,0 +1,31 @@
+{
+  "owner": "Eddie1115Eddie",
+  "repo": "type-rating-legal",
+  "base": "https://Eddie1115Eddie.github.io/type-rating-legal",
+  "apps": [
+    {
+      "slug": "a320",
+      "name": "A320 Type Rating Trainer",
+      "bundle": "com.hermesaviation.a320trainer",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/a320/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/a320/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/a320/support.html"
+    },
+    {
+      "slug": "b737",
+      "name": "B737 Type Rating Trainer",
+      "bundle": "com.hermesaviation.b737trainer",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/b737/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/b737/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/b737/support.html"
+    },
+    {
+      "slug": "pc12",
+      "name": "Pilatus PC-12 Class Rating",
+      "bundle": "com.hermesaviation.pc12trainer",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/support.html"
+    }
+  ]
+}

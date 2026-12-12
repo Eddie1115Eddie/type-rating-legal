@@ -26,6 +26,22 @@
       "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/privacy.html",
       "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/terms.html",
       "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pc12/support.html"
+    },
+    {
+      "slug": "ifr",
+      "name": "IFR Procedure Trainer",
+      "bundle": "com.hermesaviation.ifrtrainer",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/ifr/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/ifr/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/ifr/support.html"
+    },
+    {
+      "slug": "pdfsuite",
+      "name": "SUITE PDF",
+      "bundle": "com.suitepdf.suitePdfMobile",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pdfsuite/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pdfsuite/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pdfsuite/support.html"
     }
   ]
 }

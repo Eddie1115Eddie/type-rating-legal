@@ -44,6 +44,14 @@
       "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/pdfsuite/support.html"
     },
     {
+      "slug": "faa121135",
+      "name": "FAA Part 121 & 135 Prep",
+      "bundle": "com.hermesaviation.faa121135",
+      "privacyUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/faa121135/privacy.html",
+      "termsUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/faa121135/terms.html",
+      "supportUrl": "https://Eddie1115Eddie.github.io/type-rating-legal/faa121135/support.html"
+    },
+    {
       "slug": "easaqn",
       "name": "EASA Part CAT & NCO",
       "bundle": "com.hermesaviation.ea-saqn",
